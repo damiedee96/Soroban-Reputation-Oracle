@@ -1,0 +1,11 @@
+[workspace]
+members = [
+    "reputation-core",
+    "reputation-badge",
+    "reputation-registry",
+    "anti-sybil",
+]
+resolver = "2"
+
+[workspace.dependencies]
+soroban-sdk = { version = "21.0.0", features = ["testutils"] }

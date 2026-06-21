@@ -1,0 +1,27 @@
+{
+  "name": "soroban-reputation-oracle",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Decentralized reputation infrastructure for the Soroban ecosystem",
+  "workspaces": [
+    "frontend",
+    "backend/*",
+    "sdk",
+    "indexer"
+  ],
+  "scripts": {
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "dev:backend": "npm run dev --workspace=backend/api-gateway",
+    "dev:indexer": "npm run dev --workspace=indexer",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "lint": "npm run lint --workspaces"
+  },
+  "devDependencies": {
+    "turbo": "2.3.3"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}
